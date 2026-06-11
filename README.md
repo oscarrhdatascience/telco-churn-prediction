@@ -21,11 +21,13 @@ before they leave, enabling targeted retention campaigns.
 ---
 
 ## Project Structure
+```
 telco-churn-prediction/
+│
 ├── data/
-│   └── raw/                  # Dataset (not tracked by git)
+│   └──  raw/               # Dataset (not tracked by git)
 ├── notebooks/
-│   ├── 01_eda.ipynb           # Exploratory Data Analysis
+│   ├──  01_eda.ipynb           # Exploratory Data Analysis
 │   ├── 02_modeling.ipynb      # Model training and evaluation
 │   └── 03_shap_interpretability.ipynb  # SHAP explainability
 ├── src/
@@ -35,6 +37,7 @@ telco-churn-prediction/
 ├── reports/                   # Generated charts and plots
 ├── models/                    # Saved model (not tracked by git)
 └── requirements.txt
+```
 ---
 
 ## Dataset
